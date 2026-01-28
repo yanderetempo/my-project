@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Shadow Fiend</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<img src="img/shadowfiend.png" alt="Shadow Fiend">
+  <h1>Shadow Fiend</h1>
+
+  <div class="states">
+    <div id="water">Вода: <span class="count">0</span></div>
+    <div id="food">Еда: <span class="count">0</span></div>
+    <div id="energy">Энергия: <span class="count">0</span></div>
+  </div>
+
+  <div class="actions">
+    <button id="drink">Выпить</button>
+    <button id="eat">Поесть</button>
+    <button id="rest">Отдохнуть</button>
+  </div>
+
+  <div class="alert" style="display:none; color:red; margin-top:20px;">
+    Персонаж умер 💀
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
